@@ -1,0 +1,28 @@
+# Flutter
+app/.dart_tool/
+app/build/
+app/.flutter-plugins
+app/.flutter-plugins-dependencies
+app/.packages
+
+# Android / iOS generated files
+app/android/.gradle/
+app/ios/Flutter/.last_build_id/
+
+# Firebase Functions
+functions/node_modules/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+**/serviceAccountKey.json
+**/*service-account*.json
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db

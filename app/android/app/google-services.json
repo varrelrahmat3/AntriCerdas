@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "295758835196",
+    "project_id": "antricerdas-88a3f",
+    "storage_bucket": "antricerdas-88a3f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:295758835196:android:97e04b896e722ca9681679",
+        "android_client_info": {
+          "package_name": "com.example.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCpkfiUH9DykTHC3apdgNXyHOVOalVgcTI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
